@@ -27,4 +27,4 @@ After that, ReplayShelf updates itself when you open it. It never does that whil
 
 ## Something not working?
 
-Open **Settings > About > Report a problem**. It makes a file with the log, your settings and details of your PC. It can include your Windows user name and the names of your games, so look it over and send it privately instead of posting it here.
+Open **Settings > About > Report a problem**. It makes one file with the log, your settings and details of your PC. Stream keys and your Windows user name are left out, but the names of your games are in it, so look it over before you share it.
